@@ -1,0 +1,13 @@
+{
+  "name": "deploy-casper-space-dj-nft",
+  "version": "1.0.0",
+  "scripts": {
+    "install": "ts-node install.ts"
+  },
+  "dependencies": {
+    "casper-cep78-js-client": "^1.4.0",
+    "casper-js-sdk": "^2.14.0",
+    "dotenv": "^16.3.1",
+    "fs": "^0.0.1-security"
+  }
+}
